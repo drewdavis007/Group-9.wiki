@@ -1,0 +1,1 @@
+We all worked on the diagrams that were assigned to us. We got a couple of base diagrams down to help lay a foundation for the rest of them.
