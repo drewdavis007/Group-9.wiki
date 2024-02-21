@@ -6,3 +6,9 @@
 ![Activity Diagram for Admin Login](https://github.com/drewdavis007/Group-9/assets/87912801/1b39ec61-a5c7-4e5b-821b-b79a76db0752)
 ![Activity Diagram for Create Account](https://github.com/drewdavis007/Group-9/assets/87912801/14f9bc0e-207b-404d-b754-50dfe11ad5ca)
 ![Activity Diagram for Quantity Change](https://github.com/drewdavis007/Group-9/assets/87912801/93fccb24-d923-4517-bb41-61d10acf3dc1)
+
+
+![Activity_Diagram_edit-profile](https://github.com/drewdavis007/Group-9/assets/149591789/e2802534-112d-4d1e-b849-47aaafe0bdcf)
+![Activity_Diagram_login](https://github.com/drewdavis007/Group-9/assets/149591789/1f788927-b2dd-46af-8cb1-8cd3b67ff1c8)
+![Activity_Diagram_logout](https://github.com/drewdavis007/Group-9/assets/149591789/41ff6be7-1f96-4463-bc4a-2b9fe233d1b9)
+![Activity_Diagram_search](https://github.com/drewdavis007/Group-9/assets/149591789/d18fbfc6-f426-4619-b78e-3d9b180fe153)
