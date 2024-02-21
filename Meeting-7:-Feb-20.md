@@ -1,0 +1,1 @@
+Complete swimlane, sequence, architecture, and activity diagrams. Designated different parts of the component diagram for each person to complete by tomorrow (2/21). 
