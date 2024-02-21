@@ -1,0 +1,1 @@
+Finished architecture and component diagrams. Went into depth in the user interface and order processing. Ran into issues with uploading the architecture diagram that had missing elements, and then fixed another issue with a pull request that didn't go through to the main branch. 
