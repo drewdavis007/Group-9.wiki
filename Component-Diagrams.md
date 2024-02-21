@@ -1,0 +1,1 @@
+Add all Component diagrams
