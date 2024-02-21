@@ -20,4 +20,10 @@
 ![Sequence_Diagram_edit-profile](https://github.com/drewdavis007/Group-9/assets/149591789/30f7b7c7-d9e9-4a00-a3b1-4b95a6a6d085)
 ![Sequence_Diagram_logout](https://github.com/drewdavis007/Group-9/assets/149591789/910ba83e-51cc-4376-925f-279230887b13)
 
+![Delete Account Sequence drawio](https://github.com/drewdavis007/Group-9/assets/149984539/72200fd3-4341-41e7-9755-a5cad39a8350)
+![edit product drawio](https://github.com/drewdavis007/Group-9/assets/149984539/f837863c-1058-4d34-9a90-cda21b737bd9)
+![Delete product drawio](https://github.com/drewdavis007/Group-9/assets/149984539/570a1bc0-d97b-4a94-913a-919bcce74168)
+![add product sequence drawio](https://github.com/drewdavis007/Group-9/assets/149984539/b769e38c-f3e3-4640-be62-0ec5f142c0eb)
+
+
 
