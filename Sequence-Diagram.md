@@ -9,14 +9,6 @@
 ![Sequence Diagram for User add to Cart](https://github.com/drewdavis007/Group-9/assets/87912801/6586f7ec-7d99-4e37-ad13-6a0d31e3770c)
 ![Sequence Diagram for User Create Account](https://github.com/drewdavis007/Group-9/assets/87912801/050f3a85-60bb-424f-acfb-75daee238920)
 
-
-
-![Login (Forgot Password) - Sequence Diagram](https://github.com/drewdavis007/Group-9/assets/149519476/49d1db13-f43a-469f-b259-dd1ee1a6104f)
-![Login - Sequence Diagram](https://github.com/drewdavis007/Group-9/assets/149519476/d556c967-152e-45e0-bd8e-b01fdac0a621)
-![Product Comparison - Sequence Diagram](https://github.com/drewdavis007/Group-9/assets/149519476/e823aa21-1f78-49e0-9516-144d80e4d2b6)
-![Create Account - Sequence Diagram](https://github.com/drewdavis007/Group-9/assets/149519476/609a15c2-d51e-460b-af32-71d802c37a41)
-
-
 ![Sequence_Diagram_edit-profile](https://github.com/drewdavis007/Group-9/assets/149591789/30f7b7c7-d9e9-4a00-a3b1-4b95a6a6d085)
 ![Sequence_Diagram_logout](https://github.com/drewdavis007/Group-9/assets/149591789/910ba83e-51cc-4376-925f-279230887b13)
 
