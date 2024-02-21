@@ -17,5 +17,7 @@
 ![Create Account - Sequence Diagram](https://github.com/drewdavis007/Group-9/assets/149519476/609a15c2-d51e-460b-af32-71d802c37a41)
 
 
+![Sequence_Diagram_edit-profile](https://github.com/drewdavis007/Group-9/assets/149591789/30f7b7c7-d9e9-4a00-a3b1-4b95a6a6d085)
+![Sequence_Diagram_logout](https://github.com/drewdavis007/Group-9/assets/149591789/910ba83e-51cc-4376-925f-279230887b13)
 
 
