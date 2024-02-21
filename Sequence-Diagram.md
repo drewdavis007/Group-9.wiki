@@ -1,4 +1,8 @@
 # Sequence Diagrams
+![Login (Forgot Password) - Sequence Diagram](https://github.com/drewdavis007/Group-9/assets/149519476/b0f4988d-8a36-402d-a67e-98c988e127e0)
+![Product Comparison - Sequence Diagram](https://github.com/drewdavis007/Group-9/assets/149519476/eb4683d2-3137-4823-b8c1-ad644712daf2)
+![Create Account - Sequence Diagram](https://github.com/drewdavis007/Group-9/assets/149519476/dc22d56f-f3c2-4651-8152-651be9970e52)
+![Login - Sequence Diagram](https://github.com/drewdavis007/Group-9/assets/149519476/2faab103-185d-44a0-8a5b-9a654506d933)
 
 ![Seqence Diagram for Admin Validate Users](https://github.com/drewdavis007/Group-9/assets/87912801/42f14517-5337-4fe9-848e-b2708298ab1d)
 ![Sequence Diagram for Admin Approve New Users](https://github.com/drewdavis007/Group-9/assets/87912801/4e4a0b8d-d461-40a6-a2fe-90f79e740951)
