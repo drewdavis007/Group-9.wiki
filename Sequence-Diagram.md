@@ -1,6 +1,21 @@
-Add all sequence Diagrams
+# Sequence Diagrams
+
+![Seqence Diagram for Admin Validate Users](https://github.com/drewdavis007/Group-9/assets/87912801/42f14517-5337-4fe9-848e-b2708298ab1d)
+![Sequence Diagram for Admin Approve New Users](https://github.com/drewdavis007/Group-9/assets/87912801/4e4a0b8d-d461-40a6-a2fe-90f79e740951)
+![Sequence Diagram for Admin Login](https://github.com/drewdavis007/Group-9/assets/87912801/546f94e5-a846-4795-904e-b9a55ff66e41)
+![Sequence Diagram for Admin Validate New products](https://github.com/drewdavis007/Group-9/assets/87912801/52c10bad-565e-42e6-8050-31e49a2e1802)
+![Sequence Diagram for Change Quantity](https://github.com/drewdavis007/Group-9/assets/87912801/13356046-4989-4132-9ca6-cf00eb2db7ce)
+![Sequence Diagram for Delete Item From Cart](https://github.com/drewdavis007/Group-9/assets/87912801/3eeefd6e-8f62-45c3-ac21-ee5f5525b6ec)
+![Sequence Diagram for User add to Cart](https://github.com/drewdavis007/Group-9/assets/87912801/6586f7ec-7d99-4e37-ad13-6a0d31e3770c)
+![Sequence Diagram for User Create Account](https://github.com/drewdavis007/Group-9/assets/87912801/050f3a85-60bb-424f-acfb-75daee238920)
+
+
 
 ![Login (Forgot Password) - Sequence Diagram](https://github.com/drewdavis007/Group-9/assets/149519476/49d1db13-f43a-469f-b259-dd1ee1a6104f)
 ![Login - Sequence Diagram](https://github.com/drewdavis007/Group-9/assets/149519476/d556c967-152e-45e0-bd8e-b01fdac0a621)
 ![Product Comparison - Sequence Diagram](https://github.com/drewdavis007/Group-9/assets/149519476/e823aa21-1f78-49e0-9516-144d80e4d2b6)
 ![Create Account - Sequence Diagram](https://github.com/drewdavis007/Group-9/assets/149519476/609a15c2-d51e-460b-af32-71d802c37a41)
+
+
+
+
