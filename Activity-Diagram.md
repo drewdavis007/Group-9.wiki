@@ -13,4 +13,7 @@
 ![Activity_Diagram_edit-profile](https://github.com/drewdavis007/Group-9/assets/149591789/e2802534-112d-4d1e-b849-47aaafe0bdcf)
 ![Activity_Diagram_login](https://github.com/drewdavis007/Group-9/assets/149591789/1f788927-b2dd-46af-8cb1-8cd3b67ff1c8)
 ![Activity_Diagram_logout](https://github.com/drewdavis007/Group-9/assets/149591789/41ff6be7-1f96-4463-bc4a-2b9fe233d1b9)
-![Activity_Diagram_search](https://github.com/drewdavis007/Group-9/assets/149591789/d18fbfc6-f426-4619-b78e-3d9b180fe153)
+![Activity_Diagram_search](https://github.com/drewdavis007/Group-9/assets/149591789/d18fbfc6-f426-4619-b78e-3d9b180f
+
+![Delete Account Activity Diagram drawio](https://github.com/drewdavis007/Group-9/assets/149984539/b3b8f760-81dc-48ef-98ab-1ca63d776700)
+e153)
