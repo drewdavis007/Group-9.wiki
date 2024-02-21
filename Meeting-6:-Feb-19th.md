@@ -1,0 +1,1 @@
+We looked over the user stories and drew out the sequence diagrams for each one. This streamlined the process of actually making the diagrams and made the idea of activity diagrams easier to do. 
