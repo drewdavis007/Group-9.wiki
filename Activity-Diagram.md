@@ -6,6 +6,8 @@
 ![Activity Diagram for Admin Login](https://github.com/drewdavis007/Group-9/assets/87912801/1b39ec61-a5c7-4e5b-821b-b79a76db0752)
 ![Activity Diagram for Create Account](https://github.com/drewdavis007/Group-9/assets/87912801/14f9bc0e-207b-404d-b754-50dfe11ad5ca)
 ![Activity Diagram for Quantity Change](https://github.com/drewdavis007/Group-9/assets/87912801/93fccb24-d923-4517-bb41-61d10acf3dc1)
+![Activity Diagram for Delete from cart](https://github.com/drewdavis007/Group-9/assets/87912801/4bd1894b-476d-45b5-ac99-0aec231da2e2)
+
 
 
 ![Activity_Diagram_edit-profile](https://github.com/drewdavis007/Group-9/assets/149591789/e2802534-112d-4d1e-b849-47aaafe0bdcf)
