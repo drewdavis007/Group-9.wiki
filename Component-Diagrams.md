@@ -5,3 +5,4 @@
 ![Component_Diagram-Page-4](https://github.com/drewdavis007/Group-9/assets/149591789/629f22b2-c5f9-4f46-a848-006892c7cf5e)
 ![Component_Diagram-Page-6](https://github.com/drewdavis007/Group-9/assets/149591789/a7f0d4e6-55c8-47b8-b737-d51bebbdbde6)
 ![Component_Diagram-Page-7](https://github.com/drewdavis007/Group-9/assets/149591789/70020449-ad07-4f02-8885-c0f9756200bb)
+![Component Diagram Data Tier](https://github.com/drewdavis007/Group-9/assets/87912801/cb660dc2-be88-488c-9acb-a0f00b491b43)
