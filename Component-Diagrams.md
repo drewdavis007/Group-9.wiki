@@ -1,1 +1,7 @@
 ![Component_Diagram-Page-5 drawio](https://github.com/drewdavis007/Group-9/assets/149984539/64814286-51c0-4ce4-8f72-a4f013e97f65)
+![Component_Diagram-Page-1](https://github.com/drewdavis007/Group-9/assets/149591789/0a093a28-79fb-4472-916e-1673f1251173)
+![Component_Diagram-Page-2](https://github.com/drewdavis007/Group-9/assets/149591789/2801a430-52f0-4a8b-9cbd-cf6c107c465d)
+![Component_Diagram-Page-3](https://github.com/drewdavis007/Group-9/assets/149591789/495851e4-f43b-458c-9a6a-867fbda8375a)
+![Component_Diagram-Page-4](https://github.com/drewdavis007/Group-9/assets/149591789/629f22b2-c5f9-4f46-a848-006892c7cf5e)
+![Component_Diagram-Page-6](https://github.com/drewdavis007/Group-9/assets/149591789/a7f0d4e6-55c8-47b8-b737-d51bebbdbde6)
+![Component_Diagram-Page-7](https://github.com/drewdavis007/Group-9/assets/149591789/70020449-ad07-4f02-8885-c0f9756200bb)
