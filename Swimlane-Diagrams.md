@@ -12,3 +12,5 @@
 ![Swimlane_Diagram_edit-profile](https://github.com/drewdavis007/Group-9/assets/149591789/29bb080b-da0f-4f94-b4b1-e2fffa8e7f71)
 ![Swimlane_Diagram_logout](https://github.com/drewdavis007/Group-9/assets/149591789/dffe83c4-b015-49c9-8b0b-5c54217e2bcb)
 ![Swimlane_Diagram_search](https://github.com/drewdavis007/Group-9/assets/149591789/86f4920d-7800-490d-a107-44e5f4cc4cab)
+
+![Delete Account Swimline drawio](https://github.com/drewdavis007/Group-9/assets/149984539/fb5bd6f1-8fc7-49c3-8ac0-5bc015e951cd)
