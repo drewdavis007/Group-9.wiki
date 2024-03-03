@@ -1,0 +1,1 @@
+Met on Discord to check up on Django progress, talked about issues faced and progress made, created Checkup 1 PDF to turn in, and split up the coding workload for the project itself.
