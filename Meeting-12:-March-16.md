@@ -1,0 +1,1 @@
+Met on Discord to discuss Sprint 3 doc. We also added unit tests for the apps. 
