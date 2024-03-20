@@ -1,0 +1,1 @@
+Met during lab to show the completed website to the TA. TA showed us some tweaks to make in order to perfect the rest of our features. TA also told us to make a dedicated wiki page for the unit tests we created. Additionally, we discussed how to move forward in the code with the tweaks the TA presented us with. 
