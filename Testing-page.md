@@ -26,3 +26,18 @@ This screenshot shows the tests for when a seller tries to input a new item with
 
 User Testing:
 
+<img width="650" alt="Screenshot 2024-03-26 at 8 31 24 PM" src="https://github.com/drewdavis007/Group-9/assets/149591789/124e4379-e691-42ae-9a40-ccc626c1c3c2">
+
+This screenshot shows the testing for the 2 user classes: buyer and seller.
+
+Conversation Testing:
+
+<img width="663" alt="Screenshot 2024-03-26 at 8 33 18 PM" src="https://github.com/drewdavis007/Group-9/assets/149591789/5977d768-c6cf-4b8f-89f9-ba1ce8e3f15f">
+
+This code showcases the testing of creating a conversation in the database.
+
+<img width="501" alt="Screenshot 2024-03-26 at 8 33 41 PM" src="https://github.com/drewdavis007/Group-9/assets/149591789/baba4bb1-f430-40a7-acdf-c3da1a878856">
+
+This code showcases the testing of creating a message in the databse.
+
+
