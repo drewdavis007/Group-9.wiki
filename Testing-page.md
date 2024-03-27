@@ -18,4 +18,8 @@ These 3 tests work with the backend. The first test creates an item with all sec
  This screenshot holds the front end testing of if the web page exists in the location we want it to, if the url we want to access is accessible by name, and if the item is created with the proper template.
 
 <img width="612" alt="Screenshot 2024-03-26 at 7 25 52 PM" src="https://github.com/drewdavis007/Group-9/assets/149591789/aa333f10-656f-4851-9746-1df1d9c30c4c">
-This screenshot shows the test for 
+This screenshot shows the tests for when a seller tries to input a new item with no other information.
+
+
+User Testing:
+
