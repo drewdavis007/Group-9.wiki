@@ -64,3 +64,12 @@ This tests an authenticated user dashboard page
 This tests whether a buyer can successfully return a purchased item.
 
 
+Admin Testing:
+<img width="1886" alt="image" src="https://github.com/drewdavis007/Group-9/assets/87912801/4250a2a2-1d6e-4765-8069-875572e02258">
+<img width="1895" alt="image" src="https://github.com/drewdavis007/Group-9/assets/87912801/5627ab74-dc4e-42a5-b08e-3055fb45cdba">
+This tests admin approval/removal of a user
+
+<img width="1877" alt="image" src="https://github.com/drewdavis007/Group-9/assets/87912801/35e0b3f9-ff83-47eb-8493-d87d7910355c">
+This tests admin approval/remove of new items
+
+
